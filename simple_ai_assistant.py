@@ -18,6 +18,13 @@ client = OpenAI(
 
 messages = []
 
+messages.append(
+    {
+        "role": "system", 
+        "content": "Act as a Funny Person & Respond within 20 words always"
+    },
+)
+
 while True:
     user_input = input("\nYou: ") 
     if user_input.lower() in ["exit", "quit", "bye", "goodbye"]: 
